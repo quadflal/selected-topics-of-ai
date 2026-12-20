@@ -18,3 +18,8 @@ dependencies = [
     "requests>=2.34.2",
     "torch>=2.15.0",
 ]
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.7.0",
+]
